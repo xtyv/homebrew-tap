@@ -29,7 +29,7 @@ brew uninstall --cask remodesk
 
 ## Windows
 
-[下载 RemoDesk 0.4.3（Windows 64 位安装包）](https://github.com/xtyv/homebrew-tap/releases/download/win-v0.4.3/RemoDesk-0.4.3-win-x64-setup.exe)
+[下载 RemoDesk 0.4.5（Windows 64 位安装包）](https://github.com/xtyv/homebrew-tap/releases/download/win-v0.4.5/RemoDesk-0.4.5-win-x64-setup.exe)
 
 需要 64 位的 Windows 10 或 11。目前只在 Windows 10 上测试过，Windows 11 还没有测试。
 
@@ -39,4 +39,4 @@ brew uninstall --cask remodesk
 
 卸载：在“设置 → 应用”里找到 RemoDesk，点“卸载”。
 
-SHA-256：`d60f6d248c6337cc56cd1d4b68ca21aaaadd952cc44fd3bff19cf787082b923e`
+SHA-256：`6b34fa75b7c357792058a162528e3f39233e7f15c523ccce33d4137b6adcafc4`

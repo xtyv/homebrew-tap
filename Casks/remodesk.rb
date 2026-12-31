@@ -1,6 +1,6 @@
 cask "remodesk" do
-  version "0.3.3"
-  sha256 "b48142dae7f2f2f4a6ee4e4e37b3ac65516bb05b9fe054388bbb9b507736c506"
+  version "0.4.4"
+  sha256 "e4a5f0f691cb0429fda82913c8ea84a04e37d6a53900c19675e256a5d9107449"
 
   url "https://github.com/xtyv/homebrew-tap/releases/download/v#{version}/RemoDesk-#{version}-arm64.dmg"
   name "RemoDesk"

@@ -1,5 +1,10 @@
 # RemoDesk 安装
 
+- [Mac](#mac)：Apple 芯片，macOS 26 或更新版本
+- [Windows](#windows)：64 位的 Windows 10 或 11
+
+## Mac
+
 需要 Apple 芯片的 Mac（M1 及以后）、macOS 26 或更新版本，以及 [Homebrew](https://brew.sh)。
 
 安装：
@@ -21,3 +26,17 @@ brew update && brew upgrade --cask remodesk
 ```
 brew uninstall --cask remodesk
 ```
+
+## Windows
+
+[下载 RemoDesk 0.4.3（Windows 64 位安装包）](https://github.com/xtyv/homebrew-tap/releases/download/win-v0.4.3/RemoDesk-0.4.3-win-x64-setup.exe)
+
+需要 64 位的 Windows 10 或 11。目前只在 Windows 10 上测试过，Windows 11 还没有测试。
+
+下载后双击安装，不需要管理员权限。安装包还没有代码签名，Windows 可能提示“已保护你的电脑”，点“更多信息”，再点“仍要运行”。
+
+更新：先退出 RemoDesk，再下载并运行新的安装包。
+
+卸载：在“设置 → 应用”里找到 RemoDesk，点“卸载”。
+
+SHA-256：`d60f6d248c6337cc56cd1d4b68ca21aaaadd952cc44fd3bff19cf787082b923e`
